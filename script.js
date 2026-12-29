@@ -268,7 +268,7 @@ boutonPartager.addEventListener("click", function() {
 
     const prenom = champPrenom.value.trim();
 
-    const texte = `${prenom}, je te souhaite une merveilleuse année 2027 ! ❤️
+    const texte = `Je te souhaite une merveilleuse année 2027 ! ❤️
 
 Découvre ton message personnalisé ici :
 ${window.location.href}`;
