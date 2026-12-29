@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>À ceux qui comptent pour moi ❤️</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <audio id="musiqueFond" loop>
+        <source src="audio/musique.mp3" type="audio/mpeg">
+    </audio>
+    <div id="feuxArtifice"></div>
+
+    <!-- PAGE D'ACCUEIL -->
+
+    <section id="accueil">
+
+        <h1>🎆 Bienvenue en 2027 🎆</h1>
+
+        <h2>À ceux qui comptent pour moi ❤️</h2>
+
+        <p>
+            Une année s'achève, une nouvelle histoire commence.
+            J'ai un petit message spécialement pour toi !
+        </p>
+
+        <button id="commencer">
+            DÉCOUVRIR MON MESSAGE ❤️
+        </button>
+
+    </section>
+
+
+    <!-- SECTION DE PERSONNALISATION -->
+
+    <section id="personnalisation" style="display: none;">
+
+        <h2>Avant de continuer...</h2>
+
+        <p>Dis-moi qui tu es ! 😊</p>
+
+        <button onclick="choisirGenre('homme')">
+            👨 Homme
+        </button>
+
+        <button onclick="choisirGenre('femme')">
+            👩 Femme
+        </button>
+
+
+        <!-- CHOIX DU TEINT -->
+
+        <div id="choixTeint" style="display: none;">
+
+            <h3>Quel est ton teint ? 😁</h3>
+
+            <button onclick="choisirTeint('claire')">
+                🤍 Teint clair
+            </button>
+
+            <button onclick="choisirTeint('foncee')">
+                🤎 Teint foncé
+            </button>
+
+        </div>
+
+
+        <!-- SAISIE DU PRENOM -->
+
+        <div id="zonePrenom" style="display: none;">
+
+            <h3>Comment tu t'appelles ?</h3>
+
+            <input
+                type="text"
+                id="prenom"
+                placeholder="Entre ton prénom ici"
+            >
+
+            <button id="voirMessage">
+                DÉCOUVRIR MON MESSAGE ❤️
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- SECTION MESSAGE PERSONNALISE -->
+
+    <section id="message" style="display: none;">
+
+        <h2 id="titreMessage"></h2>
+
+        <p id="contenuMessage"></p>
+
+        <h3>🥂 Bonne et heureuse année 2027 ! ❤️</h3>
+
+        <button id="partagerWhatsApp">
+            📲 PARTAGER SUR WHATSAPP ❤️
+        </button>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
